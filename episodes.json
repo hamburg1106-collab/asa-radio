@@ -1,0 +1,492 @@
+[
+ {
+  "id": "20261212",
+  "title": "最新AIモデル登場と身近な経済ニュース",
+  "date_label": "12/12(土)",
+  "pub_date": "Sat, 12 Dec 2026 18:23:39 +0900",
+  "bytes": 3803471,
+  "seconds": 475,
+  "topics": [
+   {
+    "headline": "OpenAIが最上位AIモデル「GPT-6.3 Astra」を発表",
+    "source": "ITmedia AI+",
+    "link": "https://www.itmedia.co.jp/news/article/2612/12/2000003979/"
+   },
+   {
+    "headline": "楽天証券の個人情報漏えい問題で271万件に2000円相当支払いへ",
+    "source": "ITmedia ビジネス",
+    "link": "https://www.itmedia.co.jp/business/articles/2612/11/news093.html"
+   },
+   {
+    "headline": "サントリーがサイバー攻撃による出荷停止から代替システムで再開へ",
+    "source": "Googleニュース 経済",
+    "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5yRXV3OHZnbVBCd2d3WHFYaUVKZXlIaUI0TTNPZnZwY3JKNlpBMUwzMi1tWDV5cFhkbDNuaEhRWE1kdl9DM25rR1RxNmJWNXpSSzhibmtrNS1taWJHQXRN?oc=5"
+   },
+   {
+    "headline": "カインズが次世代店舗をオープン IT活用で接客時間を大幅削減",
+    "source": "ITmedia ビジネス",
+    "link": "https://www.itmedia.co.jp/business/articles/2612/12/news003.html"
+   },
+   {
+    "headline": "ニューヨーク原油先物が一時4か月ぶりの安値水準に下落",
+    "source": "Googleニュース 経済",
+    "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5VYmZWdWJYcUlpcUVkTW5MOFJ1WDhtYUZHRmg0X1VPU0VjZHRqMHJVMFhIcFZWRUhpeDlOVFQ4VG5YbG1ZMDBhR2V6ZVdZYmpYVzFfTkRPNFRuWXZYQUJQVG5EMTc?oc=5"
+   }
+  ]
+ },
+ {
+  "id": "20261211",
+  "title": "AI最新動向と相次ぐサイバー被害・株価急落",
+  "date_label": "12/11(金)",
+  "pub_date": "Fri, 11 Dec 2026 18:06:51 +0900",
+  "bytes": 3679755,
+  "seconds": 460,
+  "topics": [
+   {
+    "headline": "Googleが文字起こし特化AI「Gemini Transcribe 1」発表",
+    "source": "ITmedia AI+",
+    "link": "https://www.itmedia.co.jp/news/article/2612/11/2000003953/"
+   },
+   {
+    "headline": "AI活用で浮いた時間の85パーセントが別の仕事に回る実態",
+    "source": "ITmedia AI+",
+    "link": "https://www.itmedia.co.jp/news/article/2612/11/2000003900/"
+   },
+   {
+    "headline": "楽天証券で不正アクセス被害 顧客情報漏洩で見舞金対応",
+    "source": "Googleニュース 経済",
+    "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE4tVE1QVHdWV0VXY1VZZHMtSHB3ZzFqMS1FZTAxRFQzQkRZMkJpSW1BQ1BVZ0VaVGhuTU5vUWp1Yzd2QWxXeXNEMGlnNXZSempJWko4ZXFNdE54Qm5GTEdUUUhSaFZ4ak1DRUNMQnkyRWtsQQ?oc=5"
+   },
+   {
+    "headline": "サントリーがサイバー攻撃で出荷停止 12日再開へ",
+    "source": "Googleニュース 経済",
+    "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9iUE8xU1g0M01UQ2ctcktHRkMxV0JkdFU2LUU4OWRVcGZPRmgtYlV2clJuYlRFWUFkZ0FPOUpGUjBiUEJScWlwZmZUbGM3Q25CQm55aDlzMUw5a3U3ZFFiLWZCdWg?oc=5"
+   },
+   {
+    "headline": "日経平均株価が2200円安の大幅反落 AI投資への警戒感高まる",
+    "source": "Googleニュース 経済",
+    "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE04dTFwbHBHWi1YdUc2THBZYnZ6aWV6UHdscmNyLXVjRmp4QlFRdlRSb3JlOVVCYVczVjU3bWxacjBVLTlGVnM2MGpLa0NXQmxyb3NsRUY0QlMwZUZJVE9ZdXluSWMwVlkwb2w0ZA?oc=5"
+   }
+  ]
+ },
+ {
+  "id": "20261210",
+  "title": "あさラジ！2026年12月10日：最新AI動向と冬のボーナス・円安",
+  "date_label": "12/10(木)",
+  "pub_date": "Thu, 10 Dec 2026 16:31:56 +0900",
+  "bytes": 3776513,
+  "seconds": 472,
+  "topics": [
+   {
+    "headline": "Googleが企業向け「Geminiエージェント」やAI社員「minis」を本格展開",
+    "source": "ITmedia AI+",
+    "link": "https://www.itmedia.co.jp/news/article/2612/10/2000003888/"
+   },
+   {
+    "headline": "生成AIで領収書偽造し病気休暇不正取得、市職員が懲戒免職",
+    "source": "Googleニュース 生成AI",
+    "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPUHRrcDVpT0hwNVV6UnRPUVBHTGpBd0tHZlpyelB0cUt1UWtNNUVOcXlRd3UzSHJqYXFIbkV1V3U4bTFVc3o5cUJsb0kzQ0ZsT1Q4UTRRWkZBMk1Yak05UU5GaGJyVjl6cjZxbUFjajJ3MV9kbEpRRzhpM3VtU1g1aUsyUXp5bk0?oc=5"
+   },
+   {
+    "headline": "日本郵便がJALやKDDIと連携しドローン配送の社会実装へ",
+    "source": "ITmedia ビジネス",
+    "link": "https://www.itmedia.co.jp/business/articles/2612/10/news025.html"
+   },
+   {
+    "headline": "国家公務員に冬のボーナス支給、平均78万3600円で前年比増",
+    "source": "Googleニュース 経済",
+    "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBObXFEc1ZqZ2lkRW43UVQyQjJPUjFWTFVkM1RpYVN6V05YaVc0TmRvZW1QRy1DU3hmSjJBMUx2RlVyZUhDdVZtcDJhRmxBNlRH?oc=5"
+   },
+   {
+    "headline": "円相場が一時1ドル＝161円台後半、約4ヶ月半ぶりの円安水準",
+    "source": "Googleニュース 経済",
+    "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFAxZTlkTkNBNm9sVE9EMlZmM0NqODRXdTViVlIxclFfUmlZTEJlcHlBa29rWUxSTlhyQmtYTktKM0pDdGFKWWJRckJIbzlIV2hHSnFiOGRzMWhBT3A2SmxV?oc=5"
+   }
+  ]
+ },
+ {
+  "id": "20261209",
+  "title": "AI新時代の活用法と成長戦略・為替の動向",
+  "date_label": "12/9(水)",
+  "pub_date": "Wed, 09 Dec 2026 12:36:20 +0900",
+  "bytes": 3795739,
+  "seconds": 474,
+  "topics": [
+   {
+    "headline": "Googleが無料でも使える画像生成AI「Nano Banana 3」を発表",
+    "source": "Googleニュース 生成AI",
+    "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9CMV9uMXZHbjdWa29OV1AzVkJ4czNmdEltelZ4ZHZ6cXI1TXhUcU1wMXVCWTZtSmhvbV94SElMZWxlRFZmaEc2S2xtWTJObzBXQVlVa0lVTmwwdUlIQk9iOVRsN0xDdmhyV0E?oc=5"
+   },
+   {
+    "headline": "生成AIでお金や投資のリスク分散を相談する人が6割超に",
+    "source": "Googleニュース 生成AI",
+    "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9EajI4bTVLTFJkMEJ5aDdRSDJzMU9mQzY3eTB6YTFhN3BMN1hFMWhJUXlUaXBQZUdJRnkta0plRkNPMjRkQ1JKYXA2cXVVQmE5eG01VndsWGlKT3RncnZrNFBmQQ?oc=5"
+   },
+   {
+    "headline": "みずほ証券が自律型AI「Devin」を導入し脆弱性調査を38分に短縮",
+    "source": "ITmedia AI+",
+    "link": "https://www.itmedia.co.jp/aiplus/article/2612/09/2000003845/"
+   },
+   {
+    "headline": "政府の成長戦略原案が判明、半導体に15兆円・AI拠点に電力追加",
+    "source": "ITmedia ビジネス",
+    "link": "https://www.itmedia.co.jp/business/articles/2612/09/news043.html"
+   },
+   {
+    "headline": "ニューヨーク円相場が160円台後半へ反落、米利上げ観測が背景に",
+    "source": "Googleニュース 経済",
+    "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9pQ1VLSjZEM29TT2d0TndiY3RUZmgtY0o3MldLY1RLOGl4bkthZ0Q5WjN2cFp5REU4TmdWUXBIZ0xrU3E4NGd5TGYwUjlwUnRzVWhPVGtqMHh5dmJoYk5RN0FvTmxyMjRyRkR1bw?oc=5"
+   }
+  ]
+ },
+ {
+  "id": "20261208",
+  "title": "12月8日あさラジ！AI最新動向と暮らしのお金ニュース",
+  "date_label": "12/8(火)",
+  "pub_date": "Tue, 08 Dec 2026 15:03:41 +0900",
+  "bytes": 4953486,
+  "seconds": 619,
+  "topics": [
+   {
+    "headline": "政府が制度をAI活用前提に作り直す原則決定",
+    "source": "Googleニュース 生成AI",
+    "link": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE9QSENGOW1kcDlZcU1aZGttVGN5YmpGSE5KZ0ZFTklYdHphMjZwUkdDTTF2VVFXeXItaGlWd0dBVXZSUQ?oc=5"
+   },
+   {
+    "headline": "東京メトロが2027年度に運転士なし自動運転導入へ",
+    "source": "Googleニュース 経済",
+    "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9JSlUxTmszMS1PMF94R2cwWElPN2FOY21wTGdMNVBPeGNEOUtNUUM2czlOcm9jaGxvTHN3dk05ZjI1S0kzbmkwcHVRNU5ETGZ0dzVfUnphWDlSWDlhTUlzQzRrSDJ1TzFwTXdBUg?oc=5"
+   },
+   {
+    "headline": "出産費用無償化へ 分娩基本単価55万円で一律調整",
+    "source": "Googleニュース 経済",
+    "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE92OFl2R2xKMHdfZkUwYUJadGo5WGJOY0xzYmFDZElKNDlZN1N6cFA2NGQxc2w3MWhiZE8yQ3pvSEJwcE8yWmxRTHpweG12WHpt?oc=5"
+   },
+   {
+    "headline": "高市総理が支援金の対象年収上限480万円程度と表明",
+    "source": "Googleニュース 経済",
+    "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE50dFBUUTdnUmFlZWJ5eG1UbWZtd0s1dFpEb3h6TVMwUVNTaUZVblYxTzhfTEZFY1E1R0ZudDdNS2tnX1hNMnF5VDBPMlhjLXBJZ21UaHV2dVhCMkh4cW9wejhwY1BmZVprTkJPTE9iSE1sUkdiUWVyOVFzeDh6YVU?oc=5"
+   },
+   {
+    "headline": "AIで生まれた時間の使い道1位は「趣味・娯楽」",
+    "source": "Googleニュース 生成AI",
+    "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE0wNFF2X0RzamYxckpSMHVGRG5ER0YxcVRYWUdwVzZ4ODNtOFV1RldmeWZnRG5VR0tmQzVwbGF0RVl0SFRHaTcxSGNGRGpBbDg?oc=5"
+   }
+  ]
+ },
+ {
+  "id": "20261207",
+  "title": "生成AIの収益課題と最新の投資・セキュリティニュース",
+  "date_label": "12/7(月)",
+  "pub_date": "Mon, 07 Dec 2026 09:05:52 +0900",
+  "bytes": 4341385,
+  "seconds": 543,
+  "topics": [
+   {
+    "headline": "生成AIは儲かるのか？性能向上でも「月20ドル」固定の課題",
+    "source": "Googleニュース 生成AI",
+    "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9FZkhQVVVaOFIyWVFhVk80eFpNOWRzdkdERXJQVHRBSU9hWUVTRF9IaW5MY2JTbkZyblNZdzRteURsRVNTUWJVclpPRlRkbU4yN1NRQmx3?oc=5"
+   },
+   {
+    "headline": "AIチャットボットが投資指南、インデックスファンド推奨で3割が実行",
+    "source": "Googleニュース 生成AI",
+    "link": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxPdWVJd2lwZnN2amprUVlZR1BlT1ptdlhYVjdsZEdtaU9SbjhPVjUtUHlPRHFBc2xzUWpnUGFSVWJGUEFxOVhmSzJrUU9JMGwtdkVUUkdrVWZKSi1teGdTc3A3UFQ0Y0dyVWhrRGx2cW9RVUwzb3dWRzQzbi1NX3ZoQ1NFcU5MbldHLVlDWWVKdmFZQnhhSnd3bFEyMWJ6eFVXQ3M2aUZCUE83WTRBSkxiUlQ1c2tRRXJaMWdMVzN5Rm4tZ1Boa04ydHhMRjZvNzZRZTZwYnNkbHh0MVVYVTRlb0RPSGpOT2w1bXNORVlwbjhXdDJBeGVkcUZ0a2UwdlpHOW5Mc2Z1cVU?oc=5"
+   },
+   {
+    "headline": "関西電力が会議に「AI悪魔」召喚、脱JTCを目指すDX戦略",
+    "source": "ITmedia AI+",
+    "link": "https://www.itmedia.co.jp/business/articles/2612/07/news012.html"
+   },
+   {
+    "headline": "米国株の「23時間取引」スタート、日本からの投資はどう変わる？",
+    "source": "Googleニュース 経済",
+    "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5XeFJPanZiTXVvOGZwS1NuTzNDNlIzU2VsNVE5b2RRaV9MeXNncloxRWVLY0ZPUUpNeEFuUURJV3AyWDY3Z2tFNHBFUTRwTUc0N3VkNEhSX1BMTUJETTctdXhyRjg?oc=5"
+   },
+   {
+    "headline": "楽天証券で個人情報大量流出、設定不備と顧客離れの懸念",
+    "source": "Googleニュース 経済",
+    "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9IOVZPeG11R1RGQUdTN3M5MFFiS0ZVUUJqMllFUmNFa0pESVVSRV9OdnBkT2ktMXl2LThnRzQzNk9FX1Y5bW1vWmdxRmNkZi1Gb044RFk3Njc4ajRDUHRHamRrWHVfM1NWMHRRUmtsUlJvTzVxc2c?oc=5"
+   }
+  ]
+ },
+ {
+  "id": "20261206",
+  "title": "12月6日日曜日のあさラジAIと最新経済",
+  "date_label": "12/6(日)",
+  "pub_date": "Sun, 06 Dec 2026 08:58:01 +0900",
+  "bytes": 3618942,
+  "seconds": 452,
+  "topics": [
+   {
+    "headline": "YouTubeがAI生成楽曲をサブスク収益対象外に指定",
+    "source": "Googleニュース 生成AI",
+    "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBNZE9aODlneHZEQkZjeEtKS0pvYkszUlBrc1poeklzY0h0WjV6TzBFQlgxa1RUeWQyUGFLSVRjWlJSU2d6V1FWb1E3VXU1eFMyT2dyN1FNTEFlSzhhVzN4dWJFOGdQU3dTQzF3VGtRNE5vVGZPWGc?oc=5"
+   },
+   {
+    "headline": "ローソンが「鍋さばきロボ」調理のラーメンを実験販売",
+    "source": "ITmedia AI+",
+    "link": "https://www.itmedia.co.jp/aiplus/article/2612/05/2000003746/"
+   },
+   {
+    "headline": "AI大手2社が暗号技術の弱点を発見し対策前倒しを発表",
+    "source": "Googleニュース 経済",
+    "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE84bFd1UU9HenpaU1BHTmNmcTRvTEJtQkY0Rm1oenR5WjF1Q3JMdmNUenZKb281M0V3U0JqUDNjY003T3ZmX3gzeW9UYWZUeWEzeTV2VEFEUDBSSE1SbGw0?oc=5"
+   },
+   {
+    "headline": "ワタミが「サブウェイ」工場を新設し1000店舗を目指す",
+    "source": "Googleニュース 経済",
+    "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1EcTY5S2tZTi1HWGQ5RlpOS3B1bTljYzdaTFFTVVJ6WVFIUXV0dDQ1NU5WZ1pyS2NheWFId1hkMjF4ZWdFQVJhS2o3cnJiSTdrQVp1eUxJbWN6WmJWdXZOeUdxb3J2bXlHWGRrcQ?oc=5"
+   },
+   {
+    "headline": "東京都の「赤ちゃんギフト」で8700万円超の不正取得被害",
+    "source": "Googleニュース 経済",
+    "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE14bXNETXE4ajczSlhiYzNKLUd4eW9MWmVQdE55OXdUMzJkRmdETUxLdTJUTjRoSy1sQWNnTm5tTFR0dms1VjdZd3p5OTA4alBBWERfREhQd29BVGdpQmJJQW9BRV9xZw?oc=5"
+   }
+  ]
+ },
+ {
+  "id": "20261205",
+  "title": "暗号資産急落と株安の懸念／生活を変える最新AIと支援策",
+  "date_label": "12/5(土)",
+  "pub_date": "Sat, 05 Dec 2026 09:51:02 +0900",
+  "bytes": 4461757,
+  "seconds": 558,
+  "topics": [
+   {
+    "headline": "暗号資産ビットコインが急落 4万7000ドル台に",
+    "source": "Googleニュース 経済",
+    "link": "https://news.google.com/rss/articles/CBMiQ0FVX3lxTE9CRE1uYzJhc19SN0ZyWkZaVlVScExaWWdUYTc0d0ZGRGU0cEl4Q3lIclJ4bzdEOXBGTjIzdENuY2FPZXc?oc=5"
+   },
+   {
+    "headline": "米ナスダック下落 エヌビディア提出延期でAI株安",
+    "source": "Googleニュース 経済",
+    "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1OTEMyWWxuWTI0QVg2OVJQaWlnZEdyRFNsZzRvNDEtMG0xTVpiMXZXdG02ZDZpeWRPZS1CdlNLdGx3bmNFbEgxN0ZNS3VGdEZLYlFsNDJ6MWxBM0VYR2gw?oc=5"
+   },
+   {
+    "headline": "食料品減税に合わせ最大10万円給付を検討",
+    "source": "Googleニュース 経済",
+    "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE90MXFkM3lDRTRXTWo2U1dRM2tuQlJXaEJyejZsTDdaRHVrRUc1dURUY040WUN5T1lJZXNfdGQzRmFEelJ4dzA2YXpwZHctcmJ0azU1RThnRQ?oc=5"
+   },
+   {
+    "headline": "AI「Claude」がApple Watchでの音声対話に対応",
+    "source": "ITmedia AI+",
+    "link": "https://www.itmedia.co.jp/aiplus/article/2612/05/2000003747/"
+   },
+   {
+    "headline": "ローソンが調理ロボットによるラーメン販売を開始",
+    "source": "ITmedia AI+",
+    "link": "https://www.itmedia.co.jp/aiplus/article/2612/05/2000003746/"
+   }
+  ]
+ },
+ {
+  "id": "20261204",
+  "title": "あさラジ 金曜朝のニュースまとめ",
+  "date_label": "12/4(金)",
+  "pub_date": "Fri, 04 Dec 2026 04:28:11 +0900",
+  "bytes": 2392023,
+  "seconds": 299,
+  "topics": [
+   {
+    "headline": "電線御三家が上期で過去最高益、AI需要の取り込み",
+    "source": "ITmedia AI+",
+    "link": "https://www.itmedia.co.jp/business/articles/2612/03/news008.html"
+   },
+   {
+    "headline": "ガソリン補助金縮小で店頭価格が引き上げへ",
+    "source": "Googleニュース 経済",
+    "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBTWnp0SUhsVW54Rl9saVJpVURQVUg0Q29NWWxnZW9ERGlkTThQN2w2SXhYOVRlNjRqbW1RbWsyZlVKUlBtUkFjcjVYRnRYYTZZRlF6Y3ZTUnU2ZFd4RkdTZlpNUE9Tc01CX05XY0s1QTVGcThJaDNXdXVUYVRUa2M?oc=5"
+   },
+   {
+    "headline": "AWS re:Invent 2026開催、AIエージェントの新機能など発表",
+    "source": "Publickey",
+    "link": "https://www.publickey1.jp/blog/26/aiawsazuregoogle_cloudaiaws_continuum_for_agents.html"
+   },
+   {
+    "headline": "AI活用による“リスキリング疲れ”と企業の対策",
+    "source": "ITmedia AI+",
+    "link": "https://www.itmedia.co.jp/business/articles/2612/03/news017.html"
+   },
+   {
+    "headline": "日米財務相会談、為替への高い警戒感で一致",
+    "source": "Googleニュース 経済",
+    "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9BcVlnS29FZ1hTeGVuRW5EejJTSTRsb1AwZzFBYU1URWtvTzlsckt6ei11R1RHdHVyWkNIUlpsNy1QejV4YURjZ3FqazFnYzgtekhzaEtFbVBmZFEyNkJB?oc=5"
+   }
+  ]
+ },
+ {
+  "id": "20261203",
+  "title": "あさラジ 木曜：広がる生成AIと私たちの暮らし",
+  "date_label": "12/3(木)",
+  "pub_date": "Thu, 03 Dec 2026 00:02:29 +0900",
+  "bytes": 2754185,
+  "seconds": 344,
+  "topics": [
+   {
+    "headline": "生活者の生成AI利用率が63.7パーセントに急増",
+    "source": "Googleニュース 生成AI",
+    "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1GZlloRmpSNTdYV3VtdVBaU0pKV1UwWHpFMDJ0d0prdVhNd3NmX1FUYXg5TzF4T0RRX21Tam1wd0daMEhFTnN3NlVYM3oycjY4bXRROVNYUXpHU2JCaEE?oc=5"
+   },
+   {
+    "headline": "AWSがAIネイティブなOffice製品群を発表",
+    "source": "ITmedia AI+",
+    "link": "https://www.itmedia.co.jp/news/article/2612/02/2000003640/"
+   },
+   {
+    "headline": "ゾゾタウンが商品選びを支援する生成AI機能を導入",
+    "source": "Googleニュース 生成AI",
+    "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1SSVBzQjdvMUpTNUNXemxCa24zY2hvVDMxRU84RW5BTFY2VU4tVzdXYno4Vk5YUjY4cmMwZ1h6YXY0Nm1CTEdodFowc25OMUVFZFZTTjcyaVhSangtU2c1Szc4WQ?oc=5"
+   },
+   {
+    "headline": "政府がAI向けデータセンターの優先誘導エリア設定へ",
+    "source": "Googleニュース 経済",
+    "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9vSW1WNWVldFZic3dleHBsOGhGLXRidnk0dmJDMU5hRUhpLTRUMEE5dTRVSm1UTEtWWXFJam1NdUdKYUs5YU5tWUFKUTVZTFI4Yk42bkFIcTctTU1TMGlZ?oc=5"
+   },
+   {
+    "headline": "あすからガソリン補助金が縮小し段階的値上げへ",
+    "source": "Googleニュース 経済",
+    "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5UMFEzbWxlTlVJZWFwUEJ4WHYtb21TWm41blN6OFJDWWlScmo3OUNZQjVTeEM0RzFFd09xdXRXb0hDeVdWUW8yV2VCMHlFZThQQzdkcUF3MV90Q19LUVBNOUwzeHZkYzE5Slh3OWt6Z2dDTHFnc3R1UkhUS29GQ00?oc=5"
+   }
+  ]
+ },
+ {
+  "id": "20261201",
+  "title": "12月1日 朝のニュース：iDeCo拡充とAI・生活経済の最新動向",
+  "date_label": "12/1(火)",
+  "pub_date": "Tue, 01 Dec 2026 17:29:29 +0900",
+  "bytes": 3481016,
+  "seconds": 435,
+  "topics": [
+   {
+    "headline": "iDeCoの掛け金上限引き上げと加入年齢拡大がスタート",
+    "source": "Googleニュース 経済",
+    "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5sYW9jaEZsTzVlRktsTDU1S0MtYVQwMklBbDlQX1JScmpzaEZSY2NnUjhtZEdLMTljXzBGaGkycm9HY0l5bXFJQXV5cTBWYzBHaF9OLWRsc09tb3ducVhv?oc=5"
+   },
+   {
+    "headline": "食品スーパーの3割超が赤字に 厳しい経営環境が露呈",
+    "source": "Googleニュース 経済",
+    "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1NRjV6ODZpalQ5V3J0dUZBYl9oR1liaDlUU0g5WE1nQk5kdDJpTlpOUG95TGlpWE5XMm54V1hoVDB0Uy1CejAxM0NGWVVtRnhp?oc=5"
+   },
+   {
+    "headline": "Googleが検索履歴のAI学習利用を拒否できる新設定を提供へ",
+    "source": "ITmedia AI+",
+    "link": "https://www.itmedia.co.jp/news/article/2612/01/2000003580/"
+   },
+   {
+    "headline": "AppleがSiri AIのニュース回答強化で報道機関と契約",
+    "source": "ITmedia AI+",
+    "link": "https://www.itmedia.co.jp/news/article/2612/01/2000003582/"
+   },
+   {
+    "headline": "びっくりドンキーが調理ロボットの映像公開 人は接客に集中",
+    "source": "ITmedia AI+",
+    "link": "https://www.itmedia.co.jp/aiplus/article/2611/30/2000003575/"
+   }
+  ]
+ },
+ {
+  "id": "20261130",
+  "title": "2026年11月30日版！AI最新動向と経済の最前線",
+  "date_label": "11/30(月)",
+  "pub_date": "Mon, 30 Nov 2026 08:59:06 +0900",
+  "bytes": 4060516,
+  "seconds": 508,
+  "topics": [
+   {
+    "headline": "生成AI専門「Sakana AI」が早ければ来年上場へ",
+    "source": "Googleニュース 生成AI",
+    "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFA4XzhsYmNsQkZrYWhzb2FoMUNqN1NzLXFLZnpReVBwcU9NUW5rRF81TFRMQzhjRGhSYWJ5NFlEWmxPWGNEUDNBYl9Cei1PZ0U2SmptMkxKenNUMFZJejI4?oc=5"
+   },
+   {
+    "headline": "企業の生成AI利用コスト上昇 5割超が前年より増加",
+    "source": "Googleニュース 生成AI",
+    "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBHZWJObElwSExLOXFhdlUyUmtLQ1FycFdLWnR4NW9yTTM5UFYzejVSZGo3WFdzb21zX2Z4UWYxbjdwQ2pIaV9qa3RIZ2F6d2d4bHFfa3gtWlBoMzE5QW9yb2hUVQ?oc=5"
+   },
+   {
+    "headline": "国税庁が税務調査にAI活用 調査の精度向上へ",
+    "source": "ITmedia ビジネス",
+    "link": "https://www.itmedia.co.jp/business/articles/2611/30/news024.html"
+   },
+   {
+    "headline": "生成AIによる偽メール対策 カード明細のAIチェック",
+    "source": "Googleニュース 生成AI",
+    "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNaUZZai1Wa0tFOWhoVGE4X1JfZjRyTUNma2R1NmUydVRiV1c3V1VCbUoyeWxKcEUzSnpYVF84UWQxUXlENFU1OHkyazBNa3JvUzBHdnJHellJTkotWXJLcHZuWW95VGxaeS1oUklkNDd2TXF3SGZKSHhrWndoZnRaMkttdVc3cTU2?oc=5"
+   },
+   {
+    "headline": "米ブラックフライデー売上増も消費の二極化が鮮明に",
+    "source": "Googleニュース 経済",
+    "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5ORnBENTlsY09UMHVJR0VqWEhoSkROMTJ5NDBKVlJBclE2bTJYMUlqaUpVbVNsMFBfZ2R0c045eTl6QU8yMlNMZW13a1BkdjJGVEdneXJWeG5xUGhmU21rVW5Ra2FhcDh2UE1xS0Y4cXZycGJaV3NV?oc=5"
+   }
+  ]
+ },
+ {
+  "id": "20261129",
+  "title": "生成AIニュースと身近な物価・税制の動向",
+  "date_label": "11/29(日)",
+  "pub_date": "Sun, 29 Nov 2026 08:36:55 +0900",
+  "bytes": 4199278,
+  "seconds": 525,
+  "topics": [
+   {
+    "headline": "楽天証券の情報漏えいと生成AIを悪用した詐欺の短縮化",
+    "source": "Googleニュース 生成AI",
+    "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQdUl1TkFORmM0VW1OWTVBZkkzZFE4Q2Zqd0dtY0VpeWhnZW9BQUI5WVRtNUhJdXlYZ0w5YmNBdkVIMjMwQmJyempObDhwcFM2YjR3el9Rd1VnTmRtSVN6M0hFYUx5eEhvak80MjBIZmZrZXZqQmhQWHlsOFpDeDZmbm1BYUdaRFkx?oc=5"
+   },
+   {
+    "headline": "ローソンが生成AIの奇抜なアイデアを活用した新スイーツを開発",
+    "source": "ITmedia ビジネス",
+    "link": "https://www.itmedia.co.jp/business/articles/2611/28/news003.html"
+   },
+   {
+    "headline": "GMOペパポで11万件超のパスワードが未暗号化で流出",
+    "source": "Googleニュース 経済",
+    "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE52d1JRNERIV2hqdEpqaU9kc3RXVjdGaWFSMnduaDdiSzZ6UFg3UEh2ZTNhN2VRYWEteW5CSFh4Qng3SWQ1UGh6STQxSjNzeGVIeVk4Ni1wNTViS1VNR3Y1RS1PU0dZTWFURTI0UUlOMFluUG0wZE5CN19INjQ4NHM?oc=5"
+   },
+   {
+    "headline": "11月東京の消費者物価指数上昇と実質賃金低下による生活への影響",
+    "source": "Googleニュース 経済",
+    "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9GYlF3WGRCVjZBenRjLUVxVlJRNUlXdE9VZlZXcV9nQmc0c2NQTlZMZ3VlOEJVWjZZQWZndDRERVM0SnA2dzU3WWhWT1RBZS1mSjVZS2NRZXdUZndCX0RQUDJNUlN2Q0lzcy03cHVpTUUzVC1CVVJwam9rblJlUlE?oc=5"
+   },
+   {
+    "headline": "マンション短期転売への課税強化案と住宅資金贈与の非課税拡充検討",
+    "source": "Googleニュース 経済",
+    "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9KenQyX19UYVVJSElUU21POUZmM2ZDSG5Udlp5MWRSdU9HUnF2dTBNNFRmQjhmeGppN3hLT3ZfYTZ5TENsWi1ucElIbC0yTW9pQ3ZybU5EOA?oc=5"
+   }
+  ]
+ },
+ {
+  "id": "20261128",
+  "title": "生成AIの不安と利活用、暮らしを直撃するステルス負担",
+  "date_label": "11/28(土)",
+  "pub_date": "Sat, 28 Nov 2026 10:22:22 +0900",
+  "bytes": 2639455,
+  "seconds": 330,
+  "topics": [
+   {
+    "headline": "生成AIの犯罪悪用に対する世論の不安",
+    "source": "Googleニュース 生成AI",
+    "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE14LXFzV1l1M2IwVVpxVXZOYmhKZ3I1RFd2c2tRbFVSU0RrRlA1aFN0RHhyOWdCcjlTdmJJVXlZZTRYdlhRRWdSbGZjVWpiSlNka3BKMDM0MHdHbjlOanAw?oc=5"
+   },
+   {
+    "headline": "ローソンによる生成AI活用スイーツ開発",
+    "source": "ITmedia ビジネス",
+    "link": "https://www.itmedia.co.jp/business/articles/2611/28/news003.html"
+   },
+   {
+    "headline": "日経新聞委託先への不正アクセスと情報漏えい",
+    "source": "Googleニュース 経済",
+    "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5sUE9aYzRzRkVFQVJiYlF3LVhuS1d0cFFqaENWVjZSbktrZnlrTEVFS1dpQXhxVUQzRGJOQVJncW9xNUY3dHhFUm8wd2h4amc0cEdBRzBJZjg1dEQzSFg0?oc=5"
+   },
+   {
+    "headline": "実質賃金上昇と生活感のズレを生むステルス負担",
+    "source": "ITmedia ビジネス",
+    "link": "https://www.itmedia.co.jp/business/articles/2611/27/news045.html"
+   },
+   {
+    "headline": "住宅資金贈与の非課税枠拡充に関する検討",
+    "source": "Googleニュース 経済",
+    "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBxQUVXZEVuZFpEc0F6UVE4cFUtVUxVLVAxZTQzenY4YWtOWWJyV2dCWEI1YzNIU2QxTWxsbzFha0dCYVBCOGFzcDVLYXViODhEMVUtOFhfQ3JWVnlLaFZOdWE3MjA?oc=5"
+   }
+  ]
+ }
+]
